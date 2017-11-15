@@ -1,0 +1,3 @@
+# Overview
+
+Loads all of the base OpenGL texture types: 1D, 2D, 3D, rectangle, cube map, texture buffer, 1D array, 2D array, 2D multisampled, and 2D multisampled array. 2D, 1D, 1D array, and rectangle textures are loaded as straight image files. Cube maps, cube map arrays, 2D multisampled, 2D multisampled arrays, and 3D textures are loaded with either video or multiple image files. Texture buffers are basically just texture bindings to buffer lumps.
