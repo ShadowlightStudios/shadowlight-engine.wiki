@@ -1,1 +1,1 @@
-[https://discord.gg/VYUHEnB](Shadowlight Studios Discord server)
+[Shadowlight Studios Discord server](https://discord.gg/VYUHEnB)
