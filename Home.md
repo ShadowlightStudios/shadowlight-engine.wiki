@@ -10,7 +10,7 @@ Some of the crazy things we wanted to do in this engine were constructed out of 
 
 For example, the "freaky circle" in Thor: Ragnarok was a great example. If you haven't seen it, in one scene, Thor (the main protagonist) is trapped inside of a torus-shaped prison cell. After trying to walk around it, he comes back to where he was unusually fast. His cellmate explains that it isn't like a normal circle, more like "a freaky circle." Freaky circles are exactly what this engine was made to handle.
 
-Some games with non-Euclidean geometry are Portal, Portal 2, Antechamber, and Project NOR.
+Some games with non-Euclidean geometry are the Portal games (https://en.wikipedia.org/wiki/Portal_(series)), Antechamber (http://store.steampowered.com/app/219890/Antichamber/), and Project NOR (https://gamejolt.com/games/project-nor/93410).
 ## Changelog
 ### 11/14/17
 Created the repo; uploaded from Visual Studio on Marcus's computer.
