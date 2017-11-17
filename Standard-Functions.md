@@ -1,0 +1,2 @@
+# Overview
+The standard functions are Lua functions defined by the engine on startup. Some of them are critical to the usability of the engine (see [Managers](https://github.com/ShadowlightStudios/shadowlight-engine/wiki/Managers)) and others provide convenience functions that will be used often by Lua and are implemented in C++ for maximum speed and efficiency.
