@@ -11,6 +11,12 @@ Some of the crazy things we wanted to do in this engine were constructed out of 
 For example, the "freaky circle" in Thor: Ragnarok was a great example. If you haven't seen it, in one scene, Thor (the main protagonist) is trapped inside of a torus-shaped prison cell. After trying to walk around it, he comes back to where he was unusually fast. His cellmate explains that it isn't like a normal circle, more like "a freaky circle." Freaky circles are exactly what this engine was made to handle.
 
 Some games with non-Euclidean geometry are the Portal games (https://en.wikipedia.org/wiki/Portal_(series)), Antechamber (http://store.steampowered.com/app/219890/Antichamber/), and Project NOR (https://gamejolt.com/games/project-nor/93410).
+
+The engine is special in that it isn't necessarily 2D or 3D. It can be whatever you want; there are almost no fixed parts of the engine. The engine should stay as flexible as possible, even if that means making it very low-level (See [Editing](https://github.com/ShadowlightStudios/shadowlight-engine/wiki/Editing)).
+
+The Shadowlight Engine's base data type is called a [Lump](https://github.com/ShadowlightStudios/shadowlight-engine/wiki/Lumps). Lumps contain assets such as textures, sounds, scripts, and even videos. Through the manipulation of the lumps, scripts can do whatever they want at a very low level.
+
+[Three types](https://github.com/ShadowlightStudios/shadowlight-engine/wiki/Basic-Scripting-Mechanics) of lumps are devoted entirely to scripting. Scripts can manipulate these lumps to make "physical" game objects.
 ## Changelog
 ### 11/14/17
 Created the repo; uploaded from Visual Studio on Marcus's computer.
