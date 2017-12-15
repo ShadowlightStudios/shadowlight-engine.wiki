@@ -31,3 +31,10 @@ For fragment shaders, color attachments are bound through `colorAttachments`, wh
 "2": "vLuminance"
 }`
 Like attributes, the color attachments can be bound in any order.
+
+For programs, you specify the lumps to link in the array "link." Supported linkable lump types are just the three shader types listed above, for now. Example:
+`"link": [
+"testVert",
+"testFrag",
+"testGeo"
+]`
