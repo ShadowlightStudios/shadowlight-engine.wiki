@@ -23,3 +23,11 @@ For vertex shaders and geometry shaders, transform feedback can be bound with `x
 "fSize"
 ]
 Transform feedback is used through a transform feedback lump, which has not yet been developed.
+
+For fragment shaders, color attachments are bound through `colorAttachments`, which is an object formatted like attributes in the vertex shaders. Example:
+`"colorAttachments": {
+"0": "vFragColor",
+"1": "vGrayscale",
+"2": "vLuminance"
+}`
+Like attributes, the color attachments can be bound in any order.
