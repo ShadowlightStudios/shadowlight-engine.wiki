@@ -5,7 +5,8 @@ Uniform lumps are linked to shaders, they are an attribute of that shader. Also,
 # Global uniforms
 A [global uniform](https://www.khronos.org/opengl/wiki/Uniform_(GLSL)) is a uniform that is declared outside of a uniform block. For example:
 
-```#version 130
+```
+#version 130
 
 uniform mat4 camera;
 in vec4 vert;
@@ -20,7 +21,8 @@ This vertex shader takes vertex attribute and a uniform matrix in, and transform
 ## JSON
 In the above example, you would create a uniform lump like this:
 
-```{
+```
+{
     "globalUniforms": ["camera"]
 }
 ```
@@ -28,7 +30,8 @@ In the above example, you would create a uniform lump like this:
 The array `globalUniforms` is a list of strings representing the names of the uniforms that will be set up. You can have multiple uniforms:
 
 
-```{
+```
+{
     "globalUniforms": ["camera", "projection"]
 }
 ```
